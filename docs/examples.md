@@ -1,6 +1,6 @@
 # Built-in Concise and Concise Pro in practice
 
-Three questions, each asked in two fresh Claude Code sessions using Sonnet 5.5 at medium effort. Both styles received the same input for each pair. These are the complete final replies from those runs.
+Three questions, each asked in two fresh Claude Code sessions using Sonnet 5.5 at medium effort. The Concise Pro replies are from v0.1.1. Both styles received the same input for each pair. These are the complete final replies from those runs.
 
 ## Is the release live?
 
